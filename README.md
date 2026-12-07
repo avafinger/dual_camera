@@ -48,7 +48,7 @@ It simply retrieves frames from **Camera 1** and **Camera 2** concurrently, or f
     
     1. Camera 1 and Camera 2
 
-            /dual_camera
+            ./dual_camera
             [Cam 0] Configured /dev/video0: 1920x1080, planes=1
             [Cam 1] Configured /dev/video8: 1920x1080, planes=1
             [Cam 0] Streaming started.

@@ -18,11 +18,11 @@ It simply retrieves frames from **Camera 1** and **Camera 2** concurrently, or f
 * Building the code
     1. single camera
 
-            gcc -O2 -DNUM_CAMERAS=2 -o dual_camera dual_camera.c -lm -lpthread -ldl
+            gcc -O2 -DNUM_CAMERAS=1 -o dual_camera dual_camera.c -lm -lpthread -ldl
 
     2. dual camera
 
-            gcc -O2 -DNUM_CAMERAS=1 -o dual_camera dual_camera.c -lm -lpthread -ldl
+            gcc -O2 -DNUM_CAMERAS=2 -o dual_camera dual_camera.c -lm -lpthread -ldl
 
 * Running single camera (**NUM_CAMERAS=1**)
     
